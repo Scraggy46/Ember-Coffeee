@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ember Coffee</title>
+
+    <!-- Google Fonts (close to screenshot) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="brand">
+          <span class="brand-main">Ember</span>
+          <span class="brand-sub">Coffee</span>
+        </div>
+
+        <nav class="nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#process">Process</a>
+          <a href="#contact">Contact</a>
+          <a href="#coffee"><button class="shop-btn">Shop Now</button></a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">ARTISAN COFFEE ROASTERS</p>
+
+        <h1>
+          Roasted with <br />
+          <span>Passion</span>
+        </h1>
+
+        <p class="hero-desc">
+          From carefully selected beans to the perfect roast, we craft
+          exceptional coffee that awakens your senses and warms your soul.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#coffee"
+            ><button class="primary-btn">Explore Our Coffees</button></a
+          >
+          <a href="#about"><button class="secondary-btn">Our Story</button></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / OUR STORY -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <!-- LEFT IMAGE -->
+        <div class="about-image">
+          <img src="assets/coffee-pour.jpg" alt="Coffee pouring" />
+
+          <div class="about-badge">
+            <div class="badge-year">Est. 2009</div>
+            <div class="badge-text">Crafting Excellence</div>
+          </div>
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="about-content">
+          <p class="about-eyebrow">OUR STORY</p>
+
+          <h2>
+            Where Every Bean <br />
+            <span>Tells a Story</span>
+          </h2>
+
+          <p>
+            At Ember Coffee Roasters, we believe that great coffee is more than
+            just a beverage —it's an experience that connects people and
+            cultures. Our journey began in a small garage with a single roaster
+            and a passion for perfection.
+          </p>
+
+          <p>
+            Today, we source the finest beans from sustainable farms across 30
+            countries, working directly with farmers who share our commitment to
+            quality and ethical practices. Each batch is meticulously roasted in
+            small quantities to bring out the unique character of every origin.
+          </p>
+
+          <!-- STATS -->
+          <div class="about-stats">
+            <div class="stat">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">YEARS OF EXPERIENCE</div>
+            </div>
+
+            <div class="stat">
+              <div class="stat-number">30</div>
+              <div class="stat-label">COFFEE ORIGINS</div>
+            </div>
+
+            <div class="stat">
+              <div class="stat-number">5K+</div>
+              <div class="stat-label">HAPPY CUSTOMERS</div>
+            </div>
+
+            <div class="stat">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">ARABICA BEANS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COFFEE SELECTION -->
+    <section class="coffee" id="coffee">
+      <div class="coffee-header">
+        <p class="coffee-eyebrow">OUR SELECTION</p>
+        <h2>Signature <span>Coffees</span></h2>
+        <p class="coffee-subtext">
+          Discover our carefully curated collection of single-origin coffees,
+          each telling a unique story from farm to cup.
+        </p>
+      </div>
+
+      <div class="coffee-grid">
+        <!-- CARD 1 -->
+        <div class="coffee-card">
+          <div class="coffee-image">
+            <img src="assets/coffee-bag-1.jpg" />
+            <span class="roast-tag light">LIGHT ROAST</span>
+            <span class="price">$18</span>
+          </div>
+
+          <div class="coffee-content">
+            <p class="origin">ETHIOPIA</p>
+            <h3>Ethiopian Yirgacheffe</h3>
+            <p class="desc">
+              A bright and complex coffee with notes of jasmine and bergamot.
+            </p>
+
+            <div class="flavors">
+              <span>Floral</span>
+              <span>Citrus</span>
+              <span>Honey</span>
+            </div>
+
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="coffee-card">
+          <div class="coffee-image">
+            <img src="assets/coffee-bag-1.jpg" />
+            <span class="roast-tag medium">MEDIUM ROAST</span>
+            <span class="price">$16</span>
+          </div>
+
+          <div class="coffee-content">
+            <p class="origin">COLOMBIA</p>
+            <h3>Colombian Supremo</h3>
+            <p class="desc">
+              A well-balanced cup with sweet caramel and dark chocolate
+              undertones.
+            </p>
+
+            <div class="flavors">
+              <span>Chocolate</span>
+              <span>Caramel</span>
+              <span>Nutty</span>
+            </div>
+
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="coffee-card">
+          <div class="coffee-image">
+            <img src="assets/coffee-bag-1.jpg" />
+            <span class="roast-tag dark">DARK ROAST</span>
+            <span class="price">$17</span>
+          </div>
+
+          <div class="coffee-content">
+            <p class="origin">INDONESIA</p>
+            <h3>Sumatra Mandheling</h3>
+            <p class="desc">
+              Full-bodied with herbal notes and a smooth, lingering finish.
+            </p>
+
+            <div class="flavors">
+              <span>Earthy</span>
+              <span>Spicy</span>
+              <span>Dark Chocolate</span>
+            </div>
+
+            <button class="add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="coffee-footer">
+        <button class="view-all">View All Coffees</button>
+      </div>
+    </section>
+
+    <!-- PROCESS / OUR CRAFT -->
+    <section class="process" id="process">
+      <div class="process-overlay"></div>
+
+      <div class="process-content">
+        <p class="process-eyebrow">OUR CRAFT</p>
+
+        <h2>From Bean to <span>Brew</span></h2>
+
+        <p class="process-subtext">
+          Every cup of Ember coffee represents a journey of passion, precision,
+          and unwavering commitment to quality.
+        </p>
+
+        <!-- PROCESS STEPS -->
+        <div class="process-steps">
+          <!-- STEP 1 -->
+          <div class="step">
+            <div class="step-icon">🌱</div>
+            <p class="step-number">Step 01</p>
+            <h3>Sourcing</h3>
+            <p class="step-desc">
+              We partner with sustainable farms to select the finest green beans
+              at peak ripeness.
+            </p>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="step">
+            <div class="step-icon">🔥</div>
+            <p class="step-number">Step 02</p>
+            <h3>Roasting</h3>
+            <p class="step-desc">
+              Each batch is artfully roasted to unlock the unique flavor profile
+              of every origin.
+            </p>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="step">
+            <div class="step-icon">📦</div>
+            <p class="step-number">Step 03</p>
+            <h3>Packaging</h3>
+            <p class="step-desc">
+              Freshly roasted beans are packed immediately to preserve their
+              aromatic qualities.
+            </p>
+          </div>
+
+          <!-- STEP 4 -->
+          <div class="step">
+            <div class="step-icon">☕</div>
+            <p class="step-number">Step 04</p>
+            <h3>Enjoying</h3>
+            <p class="step-desc">
+              From our roastery to your cup, experience coffee at its absolute
+              best.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials-header">
+        <p class="testimonials-eyebrow">TESTIMONIALS</p>
+        <h2>What Our <span>Customers</span> Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- CARD 1 -->
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+
+          <div class="stars">★★★★★</div>
+
+          <p class="testimonial-text">
+            "Ember's Ethiopian Yirgacheffe completely changed my morning
+            routine. The floral notes are absolutely divine. I've never tasted
+            anything like it."
+          </p>
+
+          <div class="testimonial-user">
+            <div class="avatar">S</div>
+            <div>
+              <p class="name">Sarah Mitchell</p>
+              <p class="role">Coffee Enthusiast</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+
+          <div class="stars">★★★★★</div>
+
+          <p class="testimonial-text">
+            "As a café owner, quality is everything. Ember delivers consistently
+            exceptional beans that my customers absolutely love. Their customer
+            service is top-notch too."
+          </p>
+
+          <div class="testimonial-user">
+            <div class="avatar">J</div>
+            <div>
+              <p class="name">James Chen</p>
+              <p class="role">Café Owner</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="testimonial-card">
+          <div class="quote-icon">❝</div>
+
+          <div class="stars">★★★★★</div>
+
+          <p class="testimonial-text">
+            "The freshness of Ember's roasts is unmatched. You can truly taste
+            the difference. Their subscription service ensures I never run out
+            of my favorite blend."
+          </p>
+
+          <div class="testimonial-user">
+            <div class="avatar">E</div>
+            <div>
+              <p class="name">Emma Rodriguez</p>
+              <p class="role">Home Barista</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-container">
+        <!-- LEFT INFO -->
+        <div class="contact-info">
+          <p class="contact-eyebrow">GET IN TOUCH</p>
+
+          <h2>Visit Our <span>Roastery</span></h2>
+
+          <p class="contact-desc">
+            We'd love to hear from you! Whether you have questions about our
+            coffees, want to arrange a tasting, or discuss wholesale
+            opportunities, our team is here to help.
+          </p>
+
+          <div class="contact-details">
+            <div class="detail">
+              <span class="icon">📍</span>
+              <div>
+                <p class="label">ADDRESS</p>
+                <p class="parr">123 Roaster Lane, Portland, OR 97201</p>
+              </div>
+            </div>
+
+            <div class="detail">
+              <span class="icon">📞</span>
+              <div>
+                <p class="label">PHONE</p>
+                <p class="parr">+1 (503) 555-0189</p>
+              </div>
+            </div>
+
+            <div class="detail">
+              <span class="icon">✉️</span>
+              <div>
+                <p class="label">EMAIL</p>
+                <p class="parr">hello@embercoffee.com</p>
+              </div>
+            </div>
+
+            <div class="detail">
+              <span class="icon">⏰</span>
+              <div>
+                <p class="label">HOURS</p>
+                <p class="parr">Mon–Sat: 7am – 6pm</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+
+          <form>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" placeholder="John Doe" />
+              </div>
+
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="john@example.com" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Subject</label>
+              <input type="text" placeholder="How can we help?" />
+            </div>
+
+            <div class="form-group">
+              <label>Message</label>
+              <textarea
+                rows="5"
+                placeholder="Tell us more about your inquiry..."
+              ></textarea>
+            </div>
+
+            <button class="send-btn">✈️ Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- BRAND -->
+        <div class="footer-brand">
+          <h3>Ember <span>Coffee</span></h3>
+          <p>
+            Crafting exceptional coffee since 2009. From sustainable farms to
+            your cup, we're dedicated to the art of roasting.
+          </p>
+
+          <div class="socials">
+            <a href="#">⌗</a>
+            <a href="#">f</a>
+            <a href="#">𝕏</a>
+          </div>
+        </div>
+
+        <!-- SHOP -->
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#">All Coffees</a></li>
+            <li><a href="#">Subscriptions</a></li>
+            <li><a href="#">Brewing Equipment</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+
+        <!-- COMPANY -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+
+        <!-- SUPPORT -->
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Ember Coffee Roasters. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
